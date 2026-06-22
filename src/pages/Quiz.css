@@ -1,0 +1,27 @@
+.quiz-container { max-width: 640px; margin: 0 auto; }
+.quiz-progress { margin-bottom: 28px; }
+.quiz-progress span { font-size: 0.85rem; color: var(--slate); display: block; margin-bottom: 8px; }
+.quiz-progress__bar { height: 6px; background: #e2e8f0; border-radius: 99px; overflow: hidden; }
+.quiz-progress__bar div { height: 100%; background: var(--amber); border-radius: 99px; transition: width 0.3s ease; }
+
+.quiz-card { padding: 40px; }
+.quiz-card__num { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--amber); font-weight: 700; margin-bottom: 16px; }
+.quiz-card__q { font-family: var(--font-display); font-size: 1.5rem; color: var(--navy); margin-bottom: 36px; line-height: 1.35; }
+.quiz-card__actions { display: flex; gap: 16px; }
+.quiz-btn { flex: 1; padding: 16px; border-radius: 10px; border: 2px solid; font-size: 1rem; font-weight: 600; transition: all 0.15s; }
+.quiz-btn--yes { background: #f0fdf4; color: #065f46; border-color: #86efac; }
+.quiz-btn--yes:hover { background: #dcfce7; border-color: #22c55e; }
+.quiz-btn--no { background: #fef2f2; color: #7f1d1d; border-color: #fca5a5; }
+.quiz-btn--no:hover { background: #fee2e2; border-color: #ef4444; }
+
+.quiz-results { display: flex; flex-direction: column; gap: 16px; max-width: 640px; margin: 0 auto; }
+.result-card { padding: 28px; display: flex; align-items: flex-start; gap: 20px; position: relative; }
+.result-card--top { border: 2px solid var(--amber); }
+.result-card__rank { position: absolute; top: -12px; left: 20px; background: var(--amber); color: var(--navy); font-size: 0.72rem; font-weight: 800; text-transform: uppercase; padding: 4px 12px; border-radius: 99px; }
+.result-card__emoji { font-size: 2.5rem; flex-shrink: 0; }
+.result-card h3 { font-size: 1.1rem; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+.result-card p { font-size: 0.875rem; color: var(--slate); margin-bottom: 12px; }
+.result-card__link { display: inline-flex; align-items: center; gap: 6px; color: var(--amber); font-size: 0.85rem; font-weight: 600; }
+
+.quiz-restart { display: flex; align-items: center; gap: 8px; background: none; border: 2px solid var(--navy); color: var(--navy); padding: 12px 28px; border-radius: 8px; font-weight: 600; cursor: pointer; align-self: flex-start; transition: all 0.15s; }
+.quiz-restart:hover { background: var(--navy); color: var(--white); }

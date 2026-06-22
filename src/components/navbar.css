@@ -1,0 +1,76 @@
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  padding: 16px 0;
+  background: transparent;
+  transition: background 0.3s, box-shadow 0.3s, padding 0.3s;
+}
+.navbar--scrolled {
+  background: var(--navy);
+  box-shadow: 0 2px 20px rgba(15,27,56,0.25);
+  padding: 12px 0;
+}
+.navbar__inner {
+  display: flex; align-items: center; gap: 32px;
+}
+.navbar__brand {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--white); font-size: 1.2rem;
+  flex-shrink: 0;
+}
+.navbar__brand svg { color: var(--amber); }
+.navbar__brand strong { color: var(--amber); }
+
+.navbar__links {
+  display: flex; align-items: center; gap: 4px;
+  list-style: none; margin-left: auto;
+}
+.navbar__item a, .navbar__drop-btn {
+  display: block; padding: 8px 14px; border-radius: 6px;
+  color: rgba(255,255,255,0.82); font-size: 0.9rem; font-weight: 500;
+  transition: color 0.15s, background 0.15s;
+  background: none; border: none;
+  display: flex; align-items: center; gap: 5px;
+}
+.navbar__item a:hover, .navbar__item a.active,
+.navbar__drop-btn:hover {
+  color: var(--white); background: rgba(255,255,255,0.08);
+}
+.navbar__item a.active { color: var(--amber); }
+
+.navbar__item--drop { position: relative; }
+.navbar__dropdown {
+  position: absolute; top: calc(100% + 8px); left: 0;
+  background: var(--navy); border-radius: 10px;
+  box-shadow: 0 8px 30px rgba(15,27,56,0.3);
+  list-style: none; padding: 8px; min-width: 200px;
+  animation: fadeUp 0.15s ease;
+}
+.navbar__dropdown li a {
+  display: block; padding: 9px 14px; border-radius: 6px;
+  color: rgba(255,255,255,0.82); font-size: 0.88rem;
+  white-space: nowrap;
+}
+.navbar__dropdown li a:hover { color: var(--white); background: rgba(255,255,255,0.08); }
+
+.navbar__cta { flex-shrink: 0; font-size: 0.88rem; padding: 9px 20px; }
+
+.navbar__hamburger {
+  display: none; background: none; border: none; color: var(--white);
+  padding: 6px; margin-left: auto;
+}
+
+@media (max-width: 900px) {
+  .navbar__hamburger { display: flex; }
+  .navbar__cta { display: none; }
+  .navbar__links {
+    position: fixed; top: 60px; left: 0; right: 0;
+    background: var(--navy); flex-direction: column; align-items: stretch;
+    padding: 16px; gap: 2px;
+    display: none;
+  }
+  .navbar__links--open { display: flex; }
+  .navbar__dropdown {
+    position: static; box-shadow: none; background: rgba(255,255,255,0.05);
+    margin-top: 4px; padding: 4px;
+  }
+}

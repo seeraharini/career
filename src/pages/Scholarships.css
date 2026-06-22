@@ -1,0 +1,11 @@
+.scholar-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
+.scholar-card { padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.scholar-card__head { display: flex; align-items: center; justify-content: space-between; color: var(--amber); }
+.scholar-card h3 { font-size: 1rem; font-weight: 700; color: var(--navy); line-height: 1.4; }
+.scholar-amount { font-size: 1rem; font-weight: 700; color: var(--navy); }
+.scholar-desc { font-size: 0.875rem; color: var(--slate); line-height: 1.6; flex: 1; }
+.scholar-meta { border-top: 1px solid #f1f5f9; padding-top: 12px; display: flex; flex-direction: column; gap: 8px; }
+.scholar-meta div span { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--amber); font-weight: 700; display: block; margin-bottom: 2px; }
+.scholar-meta div p { font-size: 0.85rem; color: var(--slate); }
+.scholar-apply { display: inline-flex; align-items: center; gap: 6px; background: var(--navy); color: var(--white); padding: 10px 20px; border-radius: 7px; font-size: 0.85rem; font-weight: 600; align-self: flex-start; transition: background 0.15s; }
+.scholar-apply:hover { background: var(--navy-lt); }
